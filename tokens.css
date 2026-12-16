@@ -1,0 +1,89 @@
+/* ==========================================================================
+   MAISON FLEURIE — 3-Layer Design Token Architecture
+   Soft Typography: P052 (Headings) + TeX Gyre Heros (Body & UI)
+   ========================================================================== */
+
+:root {
+  /* Layer 1: Primitive Scale & Motion */
+  --font-display: 'P052', 'Palatino Linotype', Georgia, serif;
+  --font-body: 'TeX Gyre Heros', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --text-xs: 0.78rem;
+  --text-sm: 0.9rem;
+  --text-base: 1rem;
+  --text-lg: 1.14rem;
+  --text-xl: clamp(1.38rem, 1.12rem + 0.8vw, 1.84rem);
+  --text-2xl: clamp(1.92rem, 1.48rem + 1.55vw, 2.75rem);
+  --text-hero: clamp(2.3rem, 1.65rem + 2.4vw, 3.65rem);
+
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-arch: 180px 180px 24px 24px;
+  --radius-pill: 999px;
+
+  --container-max: 1180px;
+  --ease-silk: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-med: 340ms;
+  --dur-slow: 760ms;
+
+  /* Layer 2: Default Theme (Ivory Silk — Soft Botanical Light) */
+  --bg: #FCF9F4;
+  --bg-subtle: #F4EEE6;
+  --surface: #FFFFFF;
+  --ink: #2E2623;
+  --ink-muted: #615550;
+  --ink-soft: #82756F;
+  --accent: #9E635B;
+  --accent-hover: #834F48;
+  --accent-fg: #FFFDFB;
+  --accent-soft: rgba(158, 99, 91, 0.11);
+  --olive: #667563;
+  --olive-soft: rgba(102, 117, 99, 0.13);
+  --border: rgba(46, 38, 35, 0.11);
+  --border-strong: rgba(46, 38, 35, 0.22);
+  --shadow-soft: 0 12px 34px rgba(46, 38, 35, 0.055);
+  --shadow-card: 0 18px 44px rgba(46, 38, 35, 0.085);
+  --focus-ring: 0 0 0 3px rgba(158, 99, 91, 0.34);
+}
+
+[data-theme="blush-limestone"] {
+  --bg: #F4ECE7;
+  --bg-subtle: #EAE0D9;
+  --surface: #FDF9F6;
+  --ink: #2F2422;
+  --ink-muted: #604F4B;
+  --ink-soft: #7E6B66;
+  --accent: #8C4E48;
+  --accent-hover: #713D38;
+  --accent-fg: #FFFDFB;
+  --accent-soft: rgba(140, 78, 72, 0.12);
+  --olive: #5D6D5B;
+  --olive-soft: rgba(93, 109, 91, 0.14);
+  --border: rgba(47, 36, 34, 0.13);
+  --border-strong: rgba(47, 36, 34, 0.24);
+  --shadow-soft: 0 12px 34px rgba(47, 36, 34, 0.065);
+  --shadow-card: 0 18px 44px rgba(47, 36, 34, 0.095);
+  --focus-ring: 0 0 0 3px rgba(140, 78, 72, 0.35);
+}
+
+[data-theme="velvet-evening"] {
+  --bg: #1B1718;
+  --bg-subtle: #231E20;
+  --surface: #262022;
+  --ink: #F7F1EB;
+  --ink-muted: #CFC4BC;
+  --ink-soft: #A89C94;
+  --accent: #DBA396;
+  --accent-hover: #E7B6AA;
+  --accent-fg: #1F1716;
+  --accent-soft: rgba(219, 163, 150, 0.15);
+  --olive: #9EB09A;
+  --olive-soft: rgba(158, 176, 154, 0.15);
+  --border: rgba(247, 241, 235, 0.12);
+  --border-strong: rgba(247, 241, 235, 0.24);
+  --shadow-soft: 0 14px 36px rgba(0, 0, 0, 0.38);
+  --shadow-card: 0 18px 48px rgba(0, 0, 0, 0.46);
+  --focus-ring: 0 0 0 3px rgba(219, 163, 150, 0.4);
+}
